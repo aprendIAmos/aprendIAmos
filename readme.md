@@ -10,7 +10,7 @@ Soy Técnico Superior en Ciencia de Datos e Inteligencia Artificial y docente en
 
 ### Clasificación de frutas con redes convolucionales
 
-[Repositorio y cinco notebooks](https://github.com/aprendIAmos/clasificador) · [Exposición IFTS 24](https://www.youtube.com/watch?v=tdz72eWVvQk)
+[Web interactiva](https://cnn-fruit-classifier.netlify.app/) · [Repositorio y cinco notebooks](https://github.com/aprendIAmos/cnn-fruit-classifier) · [Exposición IFTS 24](https://www.youtube.com/watch?v=tdz72eWVvQk)
 
 ![Clasificador de frutas](assets/imagen_clasificador.png)
 
