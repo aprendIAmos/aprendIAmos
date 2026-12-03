@@ -1,104 +1,42 @@
-<h1 align="center"><b>Hola , Soy Hugo D. Peña </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<!--  -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Soy+Programador+de+Python+..&hearts;++;Me+gusta+la+Inteligencia+Artificial;La+vision+por+computadora;El+procesamiento+de+lenguaje+natual;Y+crear+proyectos+open+source."></a>
-</p>
+# Hugo D. Peña · aprendIAmos
 
-<img width="1920" height="700" src="assets/banner_yt_corto.png" />
+**Docente de Minería de Datos, Python e Inteligencia Artificial | Ciencia de Datos | Automatización**
 
-## **Sobre mi**
+Soy Técnico Superior en Ciencia de Datos e Inteligencia Artificial y docente en el Gobierno de la Ciudad de Buenos Aires. Desarrollo proyectos con Python y comparto experiencias de aprendizaje que van desde la preparación de los datos hasta la evaluación de modelos.
 
-Soy desarrollador de algoritmos de Inteligencia Artificial, Procesamiento de Lenguaje Natural y Visión por Computadora, con amplia experiencia en el desarrollo de modelos de IA y soluciones integrales relacionadas. Mi pasión es ser docente se refleja en mi canal de [YouTube](https://www.youtube.com/aprendIAmos) donde he publicado más de 50 videos y tutoriales sobre técnicas de programación, programación orientada a objetos y bases de datos. Puedes encontrar todos esos proyectos y modelos aquí en mi GitHub.
+[LinkedIn](https://ar.linkedin.com/in/aprendiamos) · [YouTube — aprendIAmos](https://www.youtube.com/@aprendIAmos)
 
-## Proyectos IA:
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">Dino de Chrome juega con IA y AG</h3>
-<div align="center">
-<a href="https://github.com/aprendIAmos/dino_chrome_ai_v2" target="_blank"><img src="assets/imagen_dino.png"></a>
-<p>
-<a href="https://github.com/aprendIAmos/dino_chrome_ai_v2" target="_blank">
-<img src="https://img.shields.io/badge/C%C3%93DIGO-80ffaa?style=for-the-badge&logo=github&logoColor=black">
-</a>
-<!-- <a href="https://youtu.be/" target="_blank">
-<img src="https://img.shields.io/badge/-Youtube-green?style=for-the-badge&color=3fFD7f">
-</a> -->
-</p>
-<p>Entrena a tu propio <strong>Dino de Chrome súper inteligente</strong>. Usando redes neuronales y algoritmos genéticos, verás cómo el dinosaurio evoluciona generación tras generación hasta convertirse en un jugador imposible de vencer. Observa su aprendizaje en tiempo real y modifica el código para crear comportamientos aún más locos.</p>
-</div>
-                                                                                      
-</td>
+## Proyectos destacados
 
-<td width="50%">
-               <br>
-<h3 align="center">Clasificador Naranjas/Manzanas con CNN</h3>
-<div align="center">                                       
-<a href="https://github.com/aprendIAmos/clasificador" target="_blank"><img src="assets/imagen_clasificador.png"></a>
-<br>
-<p>
-<a href="https://github.com/aprendIAmos/clasificador" target="_blank">
-<img src="https://img.shields.io/badge/C%C3%93DIGO-80ffaa?style=for-the-badge&logo=github&logoColor=black">
-</a>
-<!-- <a href="https://youtu.be/S" target="_blank">
-<img src="https://img.shields.io/badge/-Youtube-green?style=for-the-badge&color=FF0000">
-</a> -->
-</p>
-<p>Desarrolla un sistema de <strong>visión por computadora</strong> basado en una <strong>Red Neuronal Convolucional (CNN)</strong> para clasificar imágenes de <strong>Naranjas</strong> y <strong>Manzanas</strong>. El proyecto incluye preprocesamiento del dataset, construcción del modelo, entrenamiento supervisado y evaluación del rendimiento. Además, podrás probar el clasificador en tiempo real y ajustar parámetros para mejorar su precisión.</p>
-</div>                                                             
-</table>                                                                                 
-</div>
-<br>
+### Clasificación de frutas con redes convolucionales
 
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">Detector de objetos reciclables</h3>
-<div align="center">
-<a href="https://github.com/aprendIAmos/detector_reciclables_organicos" target="_blank"><img src="assets/imagen_detector.png"></a>
-<p>
-<a href="https://github.com/aprendIAmos/detector_reciclables_organicos" target="_blank">
-<img src="https://img.shields.io/badge/C%C3%93DIGO-80ffaa?style=for-the-badge&logo=github&logoColor=black">
-</a>
-<!-- <a href="https://youtu.be/" target="_blank">
-<img src="https://img.shields.io/badge/-Youtube-purple?style=for-the-badge&color=800080">
-</a> -->
-</p>
-<p>Aprende a programar un <strong>detector inteligente de residuos</strong>. Una clase práctica donde te enseño a utilizar <strong>visión por computadora</strong> y modelos de <strong>detección de objetos</strong> para identificar si un elemento es <strong>reciclable</strong> u <strong>orgánico</strong> en <strong>Tiempo REAL</strong>. Construye tu propio sistema automatizado para clasificación de basura y descarga todo el código listo para usar.</p>
-</div>
-                                                                                      
-</td>       
+[Repositorio y cinco notebooks](https://github.com/aprendIAmos/clasificador) · [Exposición IFTS 24](https://www.youtube.com/watch?v=tdz72eWVvQk)
 
-<td width="50%">
-<h3 align="center">Chatbot inteligente con LangChain</h3>
-<div align="center">
-<a href="https://github.com/aprendIAmos/rag_v1" target="_blank"><img src="assets/imagen_consultor.png" width="400" alt="Curso Kotlin Multiplatform"></a>
-<p>
-<a href="https://github.com/aprendIAmos/rag_v1" target="_blank">
-<img src="https://img.shields.io/badge/C%C3%93DIGO-80ffaa?style=for-the-badge&logo=github&logoColor=black">
-</a>
-<!-- <a href="https://youtu.be/" target="_blank">
-<img src="https://img.shields.io/badge/-Youtube-green?style=for-the-badge&color=3fFD7f">
-</a> -->
-</p>
-<p>Aprende a programar un <strong>Chatbot Inteligente</strong> usando <strong>LangChain</strong>. Una clase práctica donde te enseño a combinar modelos de lenguaje, memoria, herramientas y cadenas para crear un asistente capaz de responder, razonar y mantener conversaciones en <strong>Tiempo REAL</strong>. Construye tu propio sistema conversacional con IA y descarga todo el código listo para usar y modificar.</p>
-</div>
-                                                                                      
-</td>  
-</table>                                                                                 
-</div>
-<br>
+![Clasificador de frutas](assets/imagen_clasificador.png)
 
-## Habilidades y lenguajes:
+Implementación de un clasificador binario con TensorFlow y Keras. Incluye entrenamiento, visualización de filtros, comparación de resolución y color y una actividad configurable para estudiantes.
 
-### Lenguajes:
-[![My Skills](https://skillicons.dev/icons?i=py,r,js,php,solidity&perline=5)](https://skillicons.dev)
+En una corrida experimental, el modelo de 100 × 100 en color obtuvo **92,41 % de accuracy en test**. La comparación con escalas de grises y distintas resoluciones permite discutir el costo computacional y el diseño experimental.
 
-### Habilidades:
-[![My Skills](https://skillicons.dev/icons?i=git,github,anaconda,mongodb,mysql,vscode,postman&perline=7)](https://skillicons.dev)
+### RAG con Python: modelos locales y API
 
-### Frameworks & Librerías:
-[![My Skills](https://skillicons.dev/icons?i=opencv,pytorch,tensorflow,sklearn,flask,nodejs&perline=6)](https://skillicons.dev)
+[Implementación paso a paso](https://github.com/aprendIAmos/rag_pasoxpaso) · [Aplicación Streamlit](https://github.com/aprendIAmos/rag_streamlit) · [Clase en YouTube](https://www.youtube.com/watch?v=B5MpYtcw3v0)
 
-## Contacto:
-<a href="mailto:h.pena@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-aprende.ingenia@gmail.com-blue?style=flat-square&logo=gmail"></a>
+Asistentes que recuperan información de documentos para generar respuestas. Proyecto práctico que recorre el uso de Ollama, OpenAI y Streamlit.
+
+### Redes neuronales y algoritmos genéticos
+
+Experimento educativo que evoluciona los pesos de una red neuronal para aprender a jugar a un dinosaurio. Material en preparación para su presentación pública.
+
+## Tecnologías y áreas de trabajo
+
+- Python, pandas, NumPy, SQL y scikit-learn
+- TensorFlow, Keras, OpenCV y visión por computadora
+- Machine learning, evaluación de modelos y análisis de datos
+- RAG, agentes de IA y automatización
+
+## Docencia
+
+Enseño Minería de Datos, programación con Python y programación con IA. En el canal [aprendIAmos](https://www.youtube.com/@aprendIAmos) comparto clases, demos y experimentos.
+
+Para consultas profesionales, encontrame en [LinkedIn](https://ar.linkedin.com/in/aprendiamos).
